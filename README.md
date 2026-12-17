@@ -1,5 +1,7 @@
 # Hi, I'm Maxi
 
+<img src="./banner.png" width="1586" alt="My projects as stacked bricks, each on the ones it uses. Words with Agents is the base for glosslint, Vite Doctor, fleetjobs, whatfrees, whocalls, loadsheet, skillrc, fleetrc, fleetlink, is-mcp-ok, whoacted, whoasks, evenif, hookreply and is-skill-ok, with Everyplace on top. Drop lies on Words with Agents, Comark UI and ViteHub. Six Nuxt modules stand on Nuxt.">
+
 ## Main projects
 
 - **[Words with Agents](https://wordswithagents.com)**. Plain guides and open tools for working with AI agents, such as Vite Doctor, is-mcp-ok and glosslint.
