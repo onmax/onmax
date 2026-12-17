@@ -1,5 +1,7 @@
 # Hi, I'm Maxi
 
+<img src="./banner.png" width="1586" alt="My projects as a wall of bricks. Vite Doctor is the plate under Words with Agents, Comark UI and ViteHub. On Words with Agents stand its sixteen tools, from readerly and fleethosts up to whocalls and whoacted. On Comark UI, some of its blocks, such as charts, diagrams and diffs. On ViteHub, its 34 primitives, from Agent, KV and Database to Webhooks and MCP server. Everyplace and Drop lie on top. Six Nuxt modules stand on Nuxt.">
+
 ## Main projects
 
 - **[Words with Agents](https://wordswithagents.com)**. Plain guides and open tools for working with AI agents, such as Vite Doctor, is-mcp-ok and glosslint.
