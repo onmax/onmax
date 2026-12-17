@@ -1,6 +1,6 @@
 # Hi, I'm Maxi
 
-<img src="./banner.png" width="1586" alt="My projects as stacked bricks, each on the ones it uses. Words with Agents is the base for glosslint, Vite Doctor, fleetjobs, whatfrees, whocalls, loadsheet, skillrc, fleetrc, fleetlink, is-mcp-ok, whoacted, whoasks, evenif, hookreply and is-skill-ok, with Everyplace on top. Drop lies on Words with Agents, Comark UI and ViteHub. Six Nuxt modules stand on Nuxt.">
+<img src="./banner.png" width="1586" alt="My projects as a wall of bricks. Vite Doctor is the plate under Words with Agents, Comark UI and ViteHub. On Words with Agents stand its sixteen tools, from readerly and fleethosts up to whocalls and whoacted. On Comark UI, some of its blocks, such as charts, diagrams and diffs. On ViteHub, its 34 primitives, from Agent, KV and Database to Webhooks and MCP server. Everyplace and Drop lie on top. Six Nuxt modules stand on Nuxt.">
 
 ## Main projects
 
