@@ -1,21 +1,20 @@
 # Hi, I'm Maxi
 
-I build apps, open-source libraries, and tools for AI agents, mostly with Nuxt and Vue. I'm on the Nuxt ecosystem team, with [680+ merged pull requests](https://prs.onmax.me) across 90+ repositories.
-
-**Open to work.** Reach me at [hello@onmax.me](mailto:hello@onmax.me).
-
-[onmax.me](https://onmax.me) · [Handfast Studio](https://handfaststudio.com/), where I teach software and AI workshops.
-
 ## Main projects
 
-- **[ViteHub](https://vitehub.dev)**. Build servers with agent runtimes, workspaces, scheduling, storage, and search through one Vite plugin. I created it.
-- **[Better Auth for Nuxt](https://better-auth.nuxt.dev)**. Better Auth as a Nuxt module, with SSR-safe sessions. I maintain it.
-- **[Vite Doctor](https://vite-doctor.wordswithagents.com)**. Catches framework bugs in Vite, Vue, Nuxt, Nitro and H3 projects and gives your coding agent a fix for each one. 100k+ npm downloads a month.
-- **[Comark UI](https://comark-ui.onmax.me)**. 40+ Markdown blocks for docs, reviews, and agent reports. 50k+ npm downloads a month.
-- **[nuxt-skills](https://github.com/onmax/nuxt-skills)**. Vue, Nuxt, and NuxtHub skills for AI coding assistants. 700+ stars.
+- **[Words with Agents](https://wordswithagents.com)**. Plain guides and open tools for working with AI agents, such as Vite Doctor, is-mcp-ok and glosslint.
+- **[ViteHub](https://vitehub.dev)**. The server layer for Vite apps. Add databases, KV, uploads, queues, auth, and AI agents to Vite or Nuxt.
+- **[Everyplace](https://github.com/words-with-agents/everyplace)**. Keeps your agents' skills, instructions and MCP connections in sync across your computers.
+- **[Comark UI](https://comark-ui.onmax.me)**. The component library for Markdown, with 40+ blocks for docs, reviews, and agent reports.
 - **[Drop](https://drop.vitehub.dev)**. Your agent publishes its plan, page, or app. You comment on the exact spot, and it publishes the next version.
-- **[Cactus](https://usecactus.app)**. Website blocker for macOS with recurring schedules.
-- **[Formula 100](https://formula-100.com)**. Learn Spanish through connected dialogues, audio, active recall, and speaking.
+
+## About me
+
+I started Words with Agents to share plain principles and open tools for working with AI agents, and ViteHub to give Vite apps a server layer on any host. I'm on the Nuxt ecosystem team, with [680+ merged pull requests](https://prs.onmax.me) across 90+ repositories.
+
+I run [Handfast Studio](https://handfaststudio.com/), where I build personalized software for businesses and teach AI workshops.
+
+**Open to work.** Reach me at [hello@onmax.me](mailto:hello@onmax.me) or read more on [onmax.me](https://onmax.me).
 
 ## Open source
 
