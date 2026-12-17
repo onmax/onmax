@@ -25,7 +25,7 @@ I run [Handfast Studio](https://handfaststudio.com/), where I build personalized
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://onmax.me/api/oss.svg?size=small&amp;theme=dark">
     <source media="(max-width: 600px)" srcset="https://onmax.me/api/oss.svg?size=small">
     <source media="(prefers-color-scheme: dark)" srcset="https://onmax.me/api/oss.svg?theme=dark">
-    <img src="https://onmax.me/api/oss.svg" alt="Weekly npm downloads and new GitHub stars. See the breakdown by project on onmax.me." width="100%">
+    <img src="https://onmax.me/api/oss.svg" alt="Weekly npm downloads and total GitHub stars. See the breakdown by project on onmax.me." width="100%">
   </picture>
 </a>
 
